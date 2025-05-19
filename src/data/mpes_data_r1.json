@@ -1,0 +1,573 @@
+{
+  "expectations": [
+    {
+      "expectation_id": "E1",
+      "category_id": "C1",
+      "expectation_value": "Learn basic tools and codebase",
+      "role_id": "R1",
+      "description": "Learns basic tools and codebase; completes simple tasks with guidance.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Struggles to learn tools/codebase; unable to complete simple tasks even with guidance." },
+        { "rating_id": 2, "rating_role_description": "Understands some tools/concepts but often needs repeated guidance; progress is inconsistent." },
+        { "rating_id": 3, "rating_role_description": "Learns basic tools and codebase; completes simple tasks with guidance; asks relevant questions." },
+        { "rating_id": 4, "rating_role_description": "Quickly learns tools/codebase; completes tasks with minimal guidance; occasionally helps peers." },
+        { "rating_id": 5, "rating_role_description": "Independently masters tools/codebase; completes tasks without guidance; proactively helps others." }
+      ]
+    },
+    {
+      "expectation_id": "E2",
+      "category_id": "C1",
+      "expectation_value": "Write tests and follow standards",
+      "role_id": "R1",
+      "description": "Writes basic tests; follows coding standards.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Rarely writes tests or follows coding standards; needs constant reminders; errors are frequent." },
+        { "rating_id": 2, "rating_role_description": "Sometimes writes tests and follows standards, but inconsistently; needs supervision to meet quality." },
+        { "rating_id": 3, "rating_role_description": "Writes basic tests and follows coding standards when prompted; meets minimum quality expectations." },
+        { "rating_id": 4, "rating_role_description": "Proactively writes tests and follows standards; rarely needs reminders; helps improve code quality." },
+        { "rating_id": 5, "rating_role_description": "Champions testing and standards; mentors others; suggests improvements to testing practices or standards." }
+      ]
+    },
+    {
+      "expectation_id": "E3",
+      "category_id": "C1",
+      "expectation_value": "Debug and troubleshoot",
+      "role_id": "R1",
+      "description": "Learns to debug simple issues; asks for help.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Unable to debug simple issues; does not ask for help." },
+        { "rating_id": 2, "rating_role_description": "Attempts to debug but often gets stuck; needs frequent assistance." },
+        { "rating_id": 3, "rating_role_description": "Learns to debug simple issues; asks for help when needed." },
+        { "rating_id": 4, "rating_role_description": "Debugs most issues independently; seeks help for complex problems." },
+        { "rating_id": 5, "rating_role_description": "Independently debugs issues; helps others troubleshoot; suggests improvements to debugging process." }
+      ]
+    },
+    {
+      "expectation_id": "E4",
+      "category_id": "C1",
+      "expectation_value": "Optimize performance",
+      "role_id": "R1",
+      "description": "Understands basic performance concepts.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no understanding of performance concepts; code often has significant performance issues." },
+        { "rating_id": 2, "rating_role_description": "Basic understanding of performance concepts but often misses obvious optimization opportunities." },
+        { "rating_id": 3, "rating_role_description": "Understands basic performance concepts; writes code that meets minimum performance requirements." },
+        { "rating_id": 4, "rating_role_description": "Proactively considers performance implications; suggests and implements basic optimizations." },
+        { "rating_id": 5, "rating_role_description": "Deep understanding of performance concepts; identifies and implements complex optimizations; helps others improve performance." }
+      ]
+    },
+    {
+      "expectation_id": "E5",
+      "category_id": "C1",
+      "expectation_value": "Use development tools and CI/CD",
+      "role_id": "R1",
+      "description": "Learns version control and basic tools; follows workflows.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Struggles with basic tools; frequently breaks workflows; needs constant supervision." },
+        { "rating_id": 2, "rating_role_description": "Uses tools inconsistently; sometimes breaks workflows; needs regular reminders." },
+        { "rating_id": 3, "rating_role_description": "Uses version control and basic tools correctly; follows established workflows." },
+        { "rating_id": 4, "rating_role_description": "Proficient with tools; helps others with basic issues; suggests workflow improvements." },
+        { "rating_id": 5, "rating_role_description": "Masters all tools; creates documentation; improves workflows; mentors others." }
+      ]
+    },
+    {
+      "expectation_id": "E6",
+      "category_id": "C2",
+      "expectation_value": "Participate and communicate",
+      "role_id": "R1",
+      "description": "Asks questions; participates actively in meetings.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Rarely participates; doesn't ask questions; often appears disengaged in meetings." },
+        { "rating_id": 2, "rating_role_description": "Participates inconsistently; asks basic questions; sometimes appears distracted." },
+        { "rating_id": 3, "rating_role_description": "Regularly participates in meetings; asks relevant questions; stays engaged." },
+        { "rating_id": 4, "rating_role_description": "Actively contributes to discussions; asks insightful questions; helps engage others." },
+        { "rating_id": 5, "rating_role_description": "Leads discussions; asks thought-provoking questions; creates inclusive meeting environment." }
+      ]
+    },
+    {
+      "expectation_id": "E7",
+      "category_id": "C2",
+      "expectation_value": "Provide and receive feedback",
+      "role_id": "R1",
+      "description": "Open to feedback; shares progress openly.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Defensive about feedback; rarely shares progress; resists suggestions for improvement." },
+        { "rating_id": 2, "rating_role_description": "Accepts feedback but doesn't always implement it; shares progress inconsistently." },
+        { "rating_id": 3, "rating_role_description": "Openly receives feedback; implements suggestions; regularly shares progress." },
+        { "rating_id": 4, "rating_role_description": "Actively seeks feedback; implements improvements quickly; helps others with feedback." },
+        { "rating_id": 5, "rating_role_description": "Champions feedback culture; provides constructive feedback; creates safe space for sharing." }
+      ]
+    },
+    {
+      "expectation_id": "E8",
+      "category_id": "C2",
+      "expectation_value": "Document and share knowledge",
+      "role_id": "R1",
+      "description": "Documents own work and learning.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Rarely documents work; documentation is unclear or incomplete when provided." },
+        { "rating_id": 2, "rating_role_description": "Documents work inconsistently; documentation often lacks important details." },
+        { "rating_id": 3, "rating_role_description": "Regularly documents work; creates clear, basic documentation." },
+        { "rating_id": 4, "rating_role_description": "Creates comprehensive documentation; helps others improve their documentation." },
+        { "rating_id": 5, "rating_role_description": "Sets documentation standards; creates templates; mentors others in documentation best practices." }
+      ]
+    },
+    {
+      "expectation_id": "E9",
+      "category_id": "C2",
+      "expectation_value": "Engage with stakeholders",
+      "role_id": "R1",
+      "description": "Observes stakeholder interactions.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no interest in stakeholder interactions; doesn't observe or learn from meetings." },
+        { "rating_id": 2, "rating_role_description": "Minimally observes stakeholder interactions; rarely asks questions about context." },
+        { "rating_id": 3, "rating_role_description": "Actively observes stakeholder interactions; asks relevant questions to understand context." },
+        { "rating_id": 4, "rating_role_description": "Takes initiative to understand stakeholder needs; contributes to discussions when appropriate." },
+        { "rating_id": 5, "rating_role_description": "Deeply understands stakeholder perspectives; helps bridge communication gaps; mentors others in stakeholder engagement." }
+      ]
+    },
+    {
+      "expectation_id": "E10",
+      "category_id": "C3",
+      "expectation_value": "Respects others' time and is punctual",
+      "role_id": "R1",
+      "description": "Arrives on time for meetings and work; notifies if late.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Frequently late without notice; disrupts team schedules; shows no concern for others' time." },
+        { "rating_id": 2, "rating_role_description": "Sometimes late; inconsistent in notifying others; needs reminders about punctuality." },
+        { "rating_id": 3, "rating_role_description": "Consistently on time; promptly notifies if running late; respects meeting durations." },
+        { "rating_id": 4, "rating_role_description": "Always punctual; helps others stay on schedule; suggests improvements to meeting efficiency." },
+        { "rating_id": 5, "rating_role_description": "Exemplary time management; helps optimize team schedules; mentors others in time management." }
+      ]
+    },
+    {
+      "expectation_id": "E11",
+      "category_id": "C3",
+      "expectation_value": "Notifies supervisor of leave, delays, or extended absence",
+      "role_id": "R1",
+      "description": "Notifies supervisor promptly if absent or delayed.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Rarely notifies supervisor; leaves team unprepared; creates workflow disruptions." },
+        { "rating_id": 2, "rating_role_description": "Inconsistent in notifications; sometimes leaves team scrambling; needs reminders." },
+        { "rating_id": 3, "rating_role_description": "Consistently notifies supervisor promptly; ensures work coverage during absences." },
+        { "rating_id": 4, "rating_role_description": "Proactively plans absences; ensures smooth handover; helps others with coverage." },
+        { "rating_id": 5, "rating_role_description": "Sets example for team; creates absence management best practices; mentors others." }
+      ]
+    },
+    {
+      "expectation_id": "E12",
+      "category_id": "C3",
+      "expectation_value": "Demonstrates reliability and accountability",
+      "role_id": "R1",
+      "description": "Completes assigned tasks reliably.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Frequently misses deadlines; doesn't take responsibility; blames others for failures." },
+        { "rating_id": 2, "rating_role_description": "Sometimes misses deadlines; inconsistent follow-through; needs frequent reminders." },
+        { "rating_id": 3, "rating_role_description": "Completes tasks on time; takes ownership of work; communicates progress regularly." },
+        { "rating_id": 4, "rating_role_description": "Exceeds reliability expectations; helps others meet deadlines; suggests process improvements." },
+        { "rating_id": 5, "rating_role_description": "Exemplary reliability; sets team standards; mentors others in accountability." }
+      ]
+    },
+    {
+      "expectation_id": "E13",
+      "category_id": "C4",
+      "expectation_value": "Take ownership and initiative",
+      "role_id": "R1",
+      "description": "Follows direction; demonstrates eagerness to learn.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Waits for explicit direction; shows no initiative; resists learning opportunities." },
+        { "rating_id": 2, "rating_role_description": "Takes initiative inconsistently; needs encouragement to learn new things." },
+        { "rating_id": 3, "rating_role_description": "Shows eagerness to learn; takes initiative on assigned tasks; asks for new challenges." },
+        { "rating_id": 4, "rating_role_description": "Proactively identifies opportunities; seeks learning experiences; helps others learn." },
+        { "rating_id": 5, "rating_role_description": "Drives learning initiatives; creates opportunities for team growth; mentors others." }
+      ]
+    },
+    {
+      "expectation_id": "E14",
+      "category_id": "C4",
+      "expectation_value": "Coach and develop others",
+      "role_id": "R1",
+      "description": "Not expected.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no interest in helping others; keeps knowledge to self." },
+        { "rating_id": 2, "rating_role_description": "Occasionally helps peers when asked; shares knowledge inconsistently." },
+        { "rating_id": 3, "rating_role_description": "Willingly helps peers; shares knowledge; participates in team learning." },
+        { "rating_id": 4, "rating_role_description": "Proactively helps others learn; creates learning opportunities; shares knowledge effectively." },
+        { "rating_id": 5, "rating_role_description": "Creates team learning culture; mentors others; develops learning resources." }
+      ]
+    },
+    {
+      "expectation_id": "E15",
+      "category_id": "C4",
+      "expectation_value": "Drive process improvements",
+      "role_id": "R1",
+      "description": "Suggests minor improvements.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Accepts inefficient processes; never suggests improvements; resists change." },
+        { "rating_id": 2, "rating_role_description": "Occasionally identifies problems; rarely suggests solutions; needs encouragement to improve." },
+        { "rating_id": 3, "rating_role_description": "Identifies improvement opportunities; suggests practical solutions; implements changes when approved." },
+        { "rating_id": 4, "rating_role_description": "Proactively identifies improvements; implements effective solutions; helps others improve processes." },
+        { "rating_id": 5, "rating_role_description": "Drives significant process improvements; creates improvement frameworks; mentors others in process optimization." }
+      ]
+    },
+    {
+      "expectation_id": "E16",
+      "category_id": "C4",
+      "expectation_value": "Manage conflicts and challenges",
+      "role_id": "R1",
+      "description": "Not expected.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Avoids conflicts; doesn't address challenges; lets issues escalate." },
+        { "rating_id": 2, "rating_role_description": "Recognizes conflicts but needs help resolving them; inconsistent in addressing challenges." },
+        { "rating_id": 3, "rating_role_description": "Addresses conflicts constructively; seeks help when needed; learns from challenges." },
+        { "rating_id": 4, "rating_role_description": "Proactively resolves conflicts; helps others address challenges; suggests conflict resolution strategies." },
+        { "rating_id": 5, "rating_role_description": "Creates positive conflict resolution culture; mentors others in conflict management; develops team resilience." }
+      ]
+    },
+    {
+      "expectation_id": "E17",
+      "category_id": "C5",
+      "expectation_value": "Deliver quality work",
+      "role_id": "R1",
+      "description": "Contributes to team goals; delivers assigned work.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Work often requires significant rework; doesn't meet quality standards; disrupts team progress." },
+        { "rating_id": 2, "rating_role_description": "Work quality is inconsistent; sometimes needs rework; meets minimum standards with supervision." },
+        { "rating_id": 3, "rating_role_description": "Consistently delivers quality work; meets team standards; contributes to team goals." },
+        { "rating_id": 4, "rating_role_description": "Exceeds quality standards; helps others improve work quality; suggests quality improvements." },
+        { "rating_id": 5, "rating_role_description": "Sets quality standards; mentors others; drives team quality initiatives." }
+      ]
+    },
+    {
+      "expectation_id": "E18",
+      "category_id": "C5",
+      "expectation_value": "Manage risks and complexity",
+      "role_id": "R1",
+      "description": "Not expected.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Doesn't recognize risks; overwhelmed by complexity; needs constant supervision." },
+        { "rating_id": 2, "rating_role_description": "Recognizes obvious risks; struggles with complex tasks; needs regular guidance." },
+        { "rating_id": 3, "rating_role_description": "Identifies basic risks; handles simple complexity; asks for help when needed." },
+        { "rating_id": 4, "rating_role_description": "Proactively identifies risks; manages moderate complexity; helps others with risk assessment." },
+        { "rating_id": 5, "rating_role_description": "Expert in risk management; handles complex situations; mentors others in risk assessment." }
+      ]
+    },
+    {
+      "expectation_id": "E19",
+      "category_id": "C5",
+      "expectation_value": "Align work with business goals",
+      "role_id": "R1",
+      "description": "Understands basic business context.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no interest in business context; works in isolation from business goals." },
+        { "rating_id": 2, "rating_role_description": "Basic understanding of business context; needs help connecting work to goals." },
+        { "rating_id": 3, "rating_role_description": "Understands how work contributes to business goals; asks relevant questions about context." },
+        { "rating_id": 4, "rating_role_description": "Proactively aligns work with business goals; suggests improvements based on business needs." },
+        { "rating_id": 5, "rating_role_description": "Deep understanding of business impact; helps others align work with goals; identifies business opportunities." }
+      ]
+    },
+    {
+      "expectation_id": "E20",
+      "category_id": "C5",
+      "expectation_value": "Measure and communicate impact",
+      "role_id": "R1",
+      "description": "Not expected.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Doesn't track work outcomes; unable to describe impact of contributions." },
+        { "rating_id": 2, "rating_role_description": "Basic tracking of completed tasks; needs help communicating impact." },
+        { "rating_id": 3, "rating_role_description": "Tracks work outcomes; can describe basic impact of contributions." },
+        { "rating_id": 4, "rating_role_description": "Proactively measures impact; effectively communicates outcomes; helps others track results." },
+        { "rating_id": 5, "rating_role_description": "Creates impact measurement frameworks; mentors others in communicating value; drives team success metrics." }
+      ]
+    },
+    {
+      "expectation_id": "E21",
+      "category_id": "C6",
+      "expectation_value": "Learn and develop skills",
+      "role_id": "R1",
+      "description": "Actively learns; seeks feedback; sets learning goals.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Resists learning opportunities; doesn't seek feedback; shows no interest in growth." },
+        { "rating_id": 2, "rating_role_description": "Inconsistent in learning; accepts feedback but rarely implements; vague learning goals." },
+        { "rating_id": 3, "rating_role_description": "Actively seeks learning opportunities; implements feedback; sets clear learning goals." },
+        { "rating_id": 4, "rating_role_description": "Proactively identifies learning needs; quickly implements feedback; helps others learn." },
+        { "rating_id": 5, "rating_role_description": "Creates learning opportunities; mentors others; drives team learning culture." }
+      ]
+    },
+    {
+      "expectation_id": "E22",
+      "category_id": "C6",
+      "expectation_value": "Adapt to change and new technologies",
+      "role_id": "R1",
+      "description": "Open to new tools and methods.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Resists change; struggles with new technologies; needs constant support." },
+        { "rating_id": 2, "rating_role_description": "Slow to adapt; needs significant help with new tools; shows reluctance to change." },
+        { "rating_id": 3, "rating_role_description": "Adapts to changes; learns new tools with guidance; shows willingness to try new methods." },
+        { "rating_id": 4, "rating_role_description": "Quickly adapts to changes; masters new tools independently; helps others adapt." },
+        { "rating_id": 5, "rating_role_description": "Champions new technologies; creates adoption strategies; mentors others in adaptation." }
+      ]
+    },
+    {
+      "expectation_id": "E23",
+      "category_id": "C6",
+      "expectation_value": "Contribute to community and culture",
+      "role_id": "R1",
+      "description": "Participates in team events and discussions.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Avoids team events; doesn't participate in discussions; shows no interest in team culture." },
+        { "rating_id": 2, "rating_role_description": "Minimal participation; inconsistent engagement; needs encouragement to contribute." },
+        { "rating_id": 3, "rating_role_description": "Regularly participates in events; contributes to discussions; supports team culture." },
+        { "rating_id": 4, "rating_role_description": "Actively shapes team culture; organizes events; encourages others to participate." },
+        { "rating_id": 5, "rating_role_description": "Creates inclusive team culture; drives community initiatives; mentors others in cultural contribution." }
+      ]
+    },
+    {
+      "expectation_id": "E24",
+      "category_id": "C7",
+      "expectation_value": "Understand user needs and empathy",
+      "role_id": "R1",
+      "description": "Learns basic user needs and product purpose.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no interest in user needs; doesn't understand product purpose." },
+        { "rating_id": 2, "rating_role_description": "Basic understanding of user needs; needs help connecting to product purpose." },
+        { "rating_id": 3, "rating_role_description": "Understands basic user needs; can explain product purpose; asks relevant questions." },
+        { "rating_id": 4, "rating_role_description": "Deep understanding of user needs; suggests improvements based on user perspective." },
+        { "rating_id": 5, "rating_role_description": "Champions user-centric approach; mentors others in user empathy; drives user-focused improvements." }
+      ]
+    },
+    {
+      "expectation_id": "E25",
+      "category_id": "C7",
+      "expectation_value": "Incorporate feedback from users",
+      "role_id": "R1",
+      "description": "Observes user feedback and learns from it.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Ignores user feedback; doesn't learn from user experiences." },
+        { "rating_id": 2, "rating_role_description": "Basic understanding of feedback; inconsistent in applying learnings." },
+        { "rating_id": 3, "rating_role_description": "Actively observes feedback; learns from user experiences; implements basic improvements." },
+        { "rating_id": 4, "rating_role_description": "Proactively seeks user feedback; implements meaningful improvements; helps others learn from feedback." },
+        { "rating_id": 5, "rating_role_description": "Creates feedback loops; drives user-centric improvements; mentors others in feedback incorporation." }
+      ]
+    },
+    {
+      "expectation_id": "E26",
+      "category_id": "C8",
+      "expectation_value": "Explore new ideas and approaches",
+      "role_id": "R1",
+      "description": "Encouraged to suggest ideas and improvements.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Never suggests ideas; resists new approaches; shows no creativity." },
+        { "rating_id": 2, "rating_role_description": "Rarely suggests ideas; needs encouragement to explore new approaches." },
+        { "rating_id": 3, "rating_role_description": "Regularly suggests ideas; explores new approaches when encouraged." },
+        { "rating_id": 4, "rating_role_description": "Proactively suggests innovative ideas; experiments with new approaches; helps others explore." },
+        { "rating_id": 5, "rating_role_description": "Drives innovation; creates frameworks for idea exploration; mentors others in creative thinking." }
+      ]
+    },
+    {
+      "expectation_id": "E27",
+      "category_id": "C8",
+      "expectation_value": "Solve problems creatively",
+      "role_id": "R1",
+      "description": "Applies learned techniques to solve problems.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Struggles with basic problem-solving; doesn't apply learned techniques." },
+        { "rating_id": 2, "rating_role_description": "Basic problem-solving skills; inconsistent in applying techniques; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Effectively applies learned techniques; solves problems independently; asks for help when needed." },
+        { "rating_id": 4, "rating_role_description": "Creative problem-solving; suggests innovative solutions; helps others solve problems." },
+        { "rating_id": 5, "rating_role_description": "Expert problem-solver; creates problem-solving frameworks; mentors others in creative solutions." }
+      ]
+    },
+    {
+      "expectation_id": "E28",
+      "category_id": "C9",
+      "expectation_value": "Understand basic security principles",
+      "role_id": "R1",
+      "description": "Learns basic security and privacy concepts.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no understanding of security; frequently violates basic security practices." },
+        { "rating_id": 2, "rating_role_description": "Basic understanding of security; inconsistent in following practices; needs reminders." },
+        { "rating_id": 3, "rating_role_description": "Understands basic security concepts; follows security practices; asks questions about security." },
+        { "rating_id": 4, "rating_role_description": "Strong security awareness; proactively identifies security issues; helps others follow practices." },
+        { "rating_id": 5, "rating_role_description": "Security champion; creates security best practices; mentors others in security awareness." }
+      ]
+    },
+    {
+      "expectation_id": "E29",
+      "category_id": "C9",
+      "expectation_value": "Follow organizational compliance",
+      "role_id": "R1",
+      "description": "Understands company policies and guidelines.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Frequently violates policies; shows no interest in compliance; needs constant supervision." },
+        { "rating_id": 2, "rating_role_description": "Basic understanding of policies; inconsistent compliance; needs regular reminders." },
+        { "rating_id": 3, "rating_role_description": "Understands and follows policies; asks questions about compliance; stays updated on guidelines." },
+        { "rating_id": 4, "rating_role_description": "Proactively ensures compliance; helps others understand policies; suggests policy improvements." },
+        { "rating_id": 5, "rating_role_description": "Compliance champion; creates compliance resources; mentors others in policy adherence." }
+      ]
+    },
+    {
+      "expectation_id": "E30",
+      "category_id": "C10",
+      "expectation_value": "Respond to change positively",
+      "role_id": "R1",
+      "description": "Remains open to change; adapts with guidance.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Resists change; shows negative attitude; disrupts team adaptation." },
+        { "rating_id": 2, "rating_role_description": "Slow to adapt; shows reluctance; needs significant support during changes." },
+        { "rating_id": 3, "rating_role_description": "Accepts change; adapts with guidance; maintains positive attitude." },
+        { "rating_id": 4, "rating_role_description": "Embraces change; adapts quickly; helps others during transitions." },
+        { "rating_id": 5, "rating_role_description": "Champions change; creates adaptation strategies; mentors others in change management." }
+      ]
+    },
+    {
+      "expectation_id": "E31",
+      "category_id": "C11",
+      "expectation_value": "Act ethically and honestly",
+      "role_id": "R1",
+      "description": "Acts honestly; reports mistakes or concerns.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Frequently acts unethically; hides mistakes; doesn't report concerns." },
+        { "rating_id": 2, "rating_role_description": "Inconsistent ethical behavior; sometimes reports issues; needs guidance on ethical decisions." },
+        { "rating_id": 3, "rating_role_description": "Consistently acts ethically; reports mistakes; raises concerns appropriately." },
+        { "rating_id": 4, "rating_role_description": "Exemplary ethical behavior; helps others make ethical decisions; promotes transparency." },
+        { "rating_id": 5, "rating_role_description": "Ethics champion; creates ethical guidelines; mentors others in ethical decision-making." }
+      ]
+    },
+    {
+      "expectation_id": "E32",
+      "category_id": "C12",
+      "expectation_value": "Take responsibility for outcomes",
+      "role_id": "R1",
+      "description": "Completes assigned tasks reliably.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Avoids responsibility; blames others; doesn't complete tasks." },
+        { "rating_id": 2, "rating_role_description": "Takes responsibility inconsistently; sometimes completes tasks; needs supervision." },
+        { "rating_id": 3, "rating_role_description": "Takes ownership of tasks; completes work reliably; communicates progress." },
+        { "rating_id": 4, "rating_role_description": "Exceeds responsibility expectations; helps others succeed; drives team accountability." },
+        { "rating_id": 5, "rating_role_description": "Sets accountability standards; mentors others; creates responsibility frameworks." }
+      ]
+    },
+    {
+      "expectation_id": "E33",
+      "category_id": "C13",
+      "expectation_value": "Develop others' skills",
+      "role_id": "R1",
+      "description": "Not expected.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no interest in helping others; keeps knowledge to self." },
+        { "rating_id": 2, "rating_role_description": "Occasionally helps peers when asked; shares knowledge inconsistently." },
+        { "rating_id": 3, "rating_role_description": "Willingly helps peers learn; shares knowledge; participates in team development." },
+        { "rating_id": 4, "rating_role_description": "Proactively helps others develop; creates learning opportunities; mentors peers." },
+        { "rating_id": 5, "rating_role_description": "Creates development frameworks; mentors others; drives team skill development." }
+      ]
+    },
+    {
+      "expectation_id": "E34",
+      "category_id": "C14",
+      "expectation_value": "Promote inclusivity and equity",
+      "role_id": "R1",
+      "description": "Respects diverse perspectives; collaborates inclusively.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows bias; excludes others; doesn't respect diverse perspectives." },
+        { "rating_id": 2, "rating_role_description": "Basic respect for diversity; inconsistent inclusion; needs guidance on equity." },
+        { "rating_id": 3, "rating_role_description": "Respects diverse perspectives; collaborates inclusively; asks questions about equity." },
+        { "rating_id": 4, "rating_role_description": "Promotes inclusivity; creates inclusive environments; helps others understand equity." },
+        { "rating_id": 5, "rating_role_description": "Champions inclusivity; creates equity initiatives; mentors others in inclusive practices." }
+      ]
+    },
+    {
+      "expectation_id": "E35",
+      "category_id": "C15",
+      "expectation_value": "Work effectively in distributed teams",
+      "role_id": "R1",
+      "description": "Communicates clearly in remote settings; uses collaboration tools.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Struggles with remote work; poor communication; doesn't use collaboration tools." },
+        { "rating_id": 2, "rating_role_description": "Basic remote communication; inconsistent tool usage; needs help with collaboration." },
+        { "rating_id": 3, "rating_role_description": "Effective remote communication; uses collaboration tools; participates in virtual meetings." },
+        { "rating_id": 4, "rating_role_description": "Excellent remote collaboration; helps others with tools; improves virtual communication." },
+        { "rating_id": 5, "rating_role_description": "Remote work expert; creates collaboration frameworks; mentors others in distributed work." }
+      ]
+    },
+    {
+      "expectation_id": "E36",
+      "category_id": "C16",
+      "expectation_value": "Seek and apply feedback",
+      "role_id": "R1",
+      "description": "Seeks and applies feedback regularly.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Resists feedback; doesn't seek input; ignores suggestions for improvement." },
+        { "rating_id": 2, "rating_role_description": "Accepts feedback but rarely implements; inconsistent in seeking input." },
+        { "rating_id": 3, "rating_role_description": "Regularly seeks feedback; implements suggestions; shows improvement." },
+        { "rating_id": 4, "rating_role_description": "Proactively seeks feedback; quickly implements improvements; helps others with feedback." },
+        { "rating_id": 5, "rating_role_description": "Creates feedback culture; mentors others in feedback; drives team improvement." }
+      ]
+    },
+    {
+      "expectation_id": "E37",
+      "category_id": "C17",
+      "expectation_value": "Build trust and manage expectations",
+      "role_id": "R1",
+      "description": "Observes stakeholder interactions.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Breaks trust; doesn't meet expectations; shows no interest in stakeholder needs." },
+        { "rating_id": 2, "rating_role_description": "Inconsistent in building trust; sometimes meets expectations; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Builds basic trust; meets expectations; observes stakeholder interactions." },
+        { "rating_id": 4, "rating_role_description": "Strong trust builder; exceeds expectations; helps others with stakeholder management." },
+        { "rating_id": 5, "rating_role_description": "Trust champion; creates stakeholder frameworks; mentors others in relationship building." }
+      ]
+    },
+    {
+      "expectation_id": "E38",
+      "category_id": "C18",
+      "expectation_value": "Focus on outcomes and delivery",
+      "role_id": "R1",
+      "description": "Completes tasks as assigned; meets deadlines.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Misses deadlines; doesn't complete tasks; shows no concern for outcomes." },
+        { "rating_id": 2, "rating_role_description": "Inconsistent delivery; sometimes meets deadlines; needs supervision." },
+        { "rating_id": 3, "rating_role_description": "Completes tasks on time; meets deadlines; focuses on outcomes." },
+        { "rating_id": 4, "rating_role_description": "Exceeds delivery expectations; helps others meet deadlines; improves outcomes." },
+        { "rating_id": 5, "rating_role_description": "Delivery champion; creates efficiency frameworks; mentors others in outcome focus." }
+      ]
+    },
+    {
+      "expectation_id": "E39",
+      "category_id": "C19",
+      "expectation_value": "Consider environmental and social impact",
+      "role_id": "R1",
+      "description": "Learns about company's sustainability initiatives.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Shows no interest in sustainability; ignores environmental impact." },
+        { "rating_id": 2, "rating_role_description": "Basic awareness of sustainability; inconsistent in considering impact." },
+        { "rating_id": 3, "rating_role_description": "Understands sustainability initiatives; considers environmental impact in work." },
+        { "rating_id": 4, "rating_role_description": "Proactively promotes sustainability; suggests environmental improvements; helps others understand impact." },
+        { "rating_id": 5, "rating_role_description": "Sustainability champion; creates environmental initiatives; mentors others in sustainable practices." }
+      ]
+    }
+  ],
+  "role": "Intern",
+  "criteria": [
+    {
+      "id": "learning_ability",
+      "name": "Learning Ability",
+      "description": "Demonstrates willingness and ability to learn new concepts and technologies"
+    },
+    {
+      "id": "task_completion",
+      "name": "Task Completion",
+      "description": "Completes assigned tasks within given timeframes"
+    },
+    {
+      "id": "code_quality",
+      "name": "Code Quality",
+      "description": "Writes clean, readable, and maintainable code"
+    },
+    {
+      "id": "problem_solving",
+      "name": "Problem Solving",
+      "description": "Shows initiative in solving problems and seeking solutions"
+    }
+  ]
+} 

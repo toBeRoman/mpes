@@ -1,0 +1,550 @@
+{
+  "expectations": [
+    {
+      "expectation_id": "E1",
+      "category_id": "C1",
+      "expectation_value": "Learn basic tools and codebase",
+      "role_id": "R4",
+      "description": "Architects technical solutions; drives technical excellence across teams.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Struggles with technical leadership; doesn't drive team excellence; disrupts technical progress." },
+        { "rating_id": 2, "rating_role_description": "Basic technical leadership; inconsistent in driving excellence; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects technical solutions; drives technical excellence across teams." },
+        { "rating_id": 4, "rating_role_description": "Creates technical frameworks; improves team architecture; mentors technical leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops technical strategies; drives organizational excellence; leads technical innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E2",
+      "category_id": "C1",
+      "expectation_value": "Write tests and follow standards",
+      "role_id": "R4",
+      "description": "Establishes testing and quality frameworks; drives organizational standards.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor quality leadership; doesn't drive standards; disrupts team quality." },
+        { "rating_id": 2, "rating_role_description": "Basic quality leadership; inconsistent in driving standards; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Establishes testing and quality frameworks; drives organizational standards." },
+        { "rating_id": 4, "rating_role_description": "Creates quality frameworks; improves organizational standards; mentors quality leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops quality strategies; drives organizational excellence; leads quality innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E3",
+      "category_id": "C1",
+      "expectation_value": "Debug and troubleshoot",
+      "role_id": "R4",
+      "description": "Architects debugging frameworks; drives organizational troubleshooting capabilities.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor debugging leadership; doesn't drive capabilities; disrupts team problem-solving." },
+        { "rating_id": 2, "rating_role_description": "Basic debugging leadership; inconsistent in driving capabilities; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects debugging frameworks; drives organizational troubleshooting capabilities." },
+        { "rating_id": 4, "rating_role_description": "Creates debugging frameworks; improves organizational capabilities; mentors problem-solvers." },
+        { "rating_id": 5, "rating_role_description": "Develops debugging strategies; drives organizational excellence; leads problem-solving innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E4",
+      "category_id": "C1",
+      "expectation_value": "Optimize performance",
+      "role_id": "R4",
+      "description": "Architects performance frameworks; drives organizational optimization.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor performance leadership; doesn't drive optimization; disrupts team efficiency." },
+        { "rating_id": 2, "rating_role_description": "Basic performance leadership; inconsistent in driving optimization; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects performance frameworks; drives organizational optimization." },
+        { "rating_id": 4, "rating_role_description": "Creates performance frameworks; improves organizational efficiency; mentors optimization leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops performance strategies; drives organizational excellence; leads efficiency innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E5",
+      "category_id": "C1",
+      "expectation_value": "Use development tools and CI/CD",
+      "role_id": "R4",
+      "description": "Architects development frameworks; drives organizational automation.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor development leadership; doesn't drive automation; disrupts team efficiency." },
+        { "rating_id": 2, "rating_role_description": "Basic development leadership; inconsistent in driving automation; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects development frameworks; drives organizational automation." },
+        { "rating_id": 4, "rating_role_description": "Creates development frameworks; improves organizational efficiency; mentors automation leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops automation strategies; drives organizational excellence; leads efficiency innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E6",
+      "category_id": "C2",
+      "expectation_value": "Participate and communicate",
+      "role_id": "R4",
+      "description": "Drives technical communication; builds organizational knowledge sharing.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor communication leadership; doesn't drive knowledge sharing; disrupts team learning." },
+        { "rating_id": 2, "rating_role_description": "Basic communication leadership; inconsistent in driving knowledge sharing; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Drives technical communication; builds organizational knowledge sharing." },
+        { "rating_id": 4, "rating_role_description": "Creates communication frameworks; improves organizational learning; mentors knowledge leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops knowledge strategies; drives organizational excellence; leads learning innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E7",
+      "category_id": "C2",
+      "expectation_value": "Provide and receive feedback",
+      "role_id": "R4",
+      "description": "Architects feedback frameworks; drives organizational improvement.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor feedback leadership; doesn't drive improvement; disrupts team growth." },
+        { "rating_id": 2, "rating_role_description": "Basic feedback leadership; inconsistent in driving improvement; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects feedback frameworks; drives organizational improvement." },
+        { "rating_id": 4, "rating_role_description": "Creates feedback frameworks; improves organizational growth; mentors improvement leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops improvement strategies; drives organizational excellence; leads growth innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E8",
+      "category_id": "C2",
+      "expectation_value": "Document and share knowledge",
+      "role_id": "R4",
+      "description": "Architects knowledge frameworks; drives organizational learning.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor knowledge leadership; doesn't drive learning; disrupts team development." },
+        { "rating_id": 2, "rating_role_description": "Basic knowledge leadership; inconsistent in driving learning; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects knowledge frameworks; drives organizational learning." },
+        { "rating_id": 4, "rating_role_description": "Creates knowledge frameworks; improves organizational development; mentors learning leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops learning strategies; drives organizational excellence; leads development innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E9",
+      "category_id": "C2",
+      "expectation_value": "Engage with stakeholders",
+      "role_id": "R4",
+      "description": "Architects stakeholder frameworks; drives organizational relationships.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor stakeholder leadership; doesn't drive relationships; disrupts team collaboration." },
+        { "rating_id": 2, "rating_role_description": "Basic stakeholder leadership; inconsistent in driving relationships; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects stakeholder frameworks; drives organizational relationships." },
+        { "rating_id": 4, "rating_role_description": "Creates relationship frameworks; improves organizational collaboration; mentors stakeholder leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops collaboration strategies; drives organizational excellence; leads relationship innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E10",
+      "category_id": "C3",
+      "expectation_value": "Respects others' time and is punctual",
+      "role_id": "R4",
+      "description": "Architects time management frameworks; drives organizational efficiency.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor time leadership; doesn't drive efficiency; disrupts team productivity." },
+        { "rating_id": 2, "rating_role_description": "Basic time leadership; inconsistent in driving efficiency; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects time management frameworks; drives organizational efficiency." },
+        { "rating_id": 4, "rating_role_description": "Creates efficiency frameworks; improves organizational productivity; mentors time leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops productivity strategies; drives organizational excellence; leads efficiency innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E11",
+      "category_id": "C3",
+      "expectation_value": "Notifies supervisor of leave, delays, or extended absence",
+      "role_id": "R4",
+      "description": "Architects absence frameworks; drives organizational continuity.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor absence leadership; doesn't drive continuity; disrupts team operations." },
+        { "rating_id": 2, "rating_role_description": "Basic absence leadership; inconsistent in driving continuity; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects absence frameworks; drives organizational continuity." },
+        { "rating_id": 4, "rating_role_description": "Creates continuity frameworks; improves organizational operations; mentors absence leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops operations strategies; drives organizational excellence; leads continuity innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E12",
+      "category_id": "C3",
+      "expectation_value": "Demonstrates reliability and accountability",
+      "role_id": "R4",
+      "description": "Architects accountability frameworks; drives organizational trust.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor accountability leadership; doesn't drive trust; disrupts team reliability." },
+        { "rating_id": 2, "rating_role_description": "Basic accountability leadership; inconsistent in driving trust; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects accountability frameworks; drives organizational trust." },
+        { "rating_id": 4, "rating_role_description": "Creates trust frameworks; improves organizational reliability; mentors accountability leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops reliability strategies; drives organizational excellence; leads trust innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E13",
+      "category_id": "C4",
+      "expectation_value": "Take ownership and initiative",
+      "role_id": "R4",
+      "description": "Architects ownership frameworks; drives organizational initiative.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor ownership leadership; doesn't drive initiative; disrupts team progress." },
+        { "rating_id": 2, "rating_role_description": "Basic ownership leadership; inconsistent in driving initiative; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects ownership frameworks; drives organizational initiative." },
+        { "rating_id": 4, "rating_role_description": "Creates initiative frameworks; improves organizational progress; mentors ownership leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops progress strategies; drives organizational excellence; leads initiative innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E14",
+      "category_id": "C4",
+      "expectation_value": "Coach and develop others",
+      "role_id": "R4",
+      "description": "Architects development frameworks; drives organizational growth.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor development leadership; doesn't drive growth; disrupts team advancement." },
+        { "rating_id": 2, "rating_role_description": "Basic development leadership; inconsistent in driving growth; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects development frameworks; drives organizational growth." },
+        { "rating_id": 4, "rating_role_description": "Creates growth frameworks; improves organizational advancement; mentors development leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops advancement strategies; drives organizational excellence; leads growth innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E15",
+      "category_id": "C4",
+      "expectation_value": "Drive process improvements",
+      "role_id": "R4",
+      "description": "Architects process frameworks; drives organizational optimization.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor process leadership; doesn't drive optimization; disrupts team efficiency." },
+        { "rating_id": 2, "rating_role_description": "Basic process leadership; inconsistent in driving optimization; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects process frameworks; drives organizational optimization." },
+        { "rating_id": 4, "rating_role_description": "Creates optimization frameworks; improves organizational efficiency; mentors process leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops efficiency strategies; drives organizational excellence; leads optimization innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E16",
+      "category_id": "C4",
+      "expectation_value": "Manage conflicts and challenges",
+      "role_id": "R4",
+      "description": "Architects conflict frameworks; drives organizational harmony.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor conflict leadership; doesn't drive harmony; disrupts team relationships." },
+        { "rating_id": 2, "rating_role_description": "Basic conflict leadership; inconsistent in driving harmony; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects conflict frameworks; drives organizational harmony." },
+        { "rating_id": 4, "rating_role_description": "Creates harmony frameworks; improves organizational relationships; mentors conflict leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops relationship strategies; drives organizational excellence; leads harmony innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E17",
+      "category_id": "C5",
+      "expectation_value": "Deliver quality work",
+      "role_id": "R4",
+      "description": "Architects quality frameworks; drives organizational excellence.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor quality leadership; doesn't drive excellence; disrupts team standards." },
+        { "rating_id": 2, "rating_role_description": "Basic quality leadership; inconsistent in driving excellence; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects quality frameworks; drives organizational excellence." },
+        { "rating_id": 4, "rating_role_description": "Creates excellence frameworks; improves organizational standards; mentors quality leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops standard strategies; drives organizational excellence; leads quality innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E18",
+      "category_id": "C5",
+      "expectation_value": "Manage risks and complexity",
+      "role_id": "R4",
+      "description": "Architects risk frameworks; drives organizational resilience.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor risk leadership; doesn't drive resilience; disrupts team safety." },
+        { "rating_id": 2, "rating_role_description": "Basic risk leadership; inconsistent in driving resilience; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects risk frameworks; drives organizational resilience." },
+        { "rating_id": 4, "rating_role_description": "Creates resilience frameworks; improves organizational safety; mentors risk leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops safety strategies; drives organizational excellence; leads resilience innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E19",
+      "category_id": "C5",
+      "expectation_value": "Align work with business goals",
+      "role_id": "R4",
+      "description": "Architects business frameworks; drives organizational alignment.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor business leadership; doesn't drive alignment; disrupts team strategy." },
+        { "rating_id": 2, "rating_role_description": "Basic business leadership; inconsistent in driving alignment; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects business frameworks; drives organizational alignment." },
+        { "rating_id": 4, "rating_role_description": "Creates alignment frameworks; improves organizational strategy; mentors business leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops strategy frameworks; drives organizational excellence; leads alignment innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E20",
+      "category_id": "C5",
+      "expectation_value": "Measure and communicate impact",
+      "role_id": "R4",
+      "description": "Architects impact frameworks; drives organizational success.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor impact leadership; doesn't drive success; disrupts team outcomes." },
+        { "rating_id": 2, "rating_role_description": "Basic impact leadership; inconsistent in driving success; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects impact frameworks; drives organizational success." },
+        { "rating_id": 4, "rating_role_description": "Creates success frameworks; improves organizational outcomes; mentors impact leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops outcome strategies; drives organizational excellence; leads success innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E21",
+      "category_id": "C6",
+      "expectation_value": "Learn and develop skills",
+      "role_id": "R4",
+      "description": "Architects learning frameworks; drives organizational development.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor learning leadership; doesn't drive development; disrupts team growth." },
+        { "rating_id": 2, "rating_role_description": "Basic learning leadership; inconsistent in driving development; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects learning frameworks; drives organizational development." },
+        { "rating_id": 4, "rating_role_description": "Creates development frameworks; improves organizational growth; mentors learning leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops growth strategies; drives organizational excellence; leads development innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E22",
+      "category_id": "C6",
+      "expectation_value": "Adapt to change and new technologies",
+      "role_id": "R4",
+      "description": "Architects adaptation frameworks; drives organizational innovation.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor adaptation leadership; doesn't drive innovation; disrupts team progress." },
+        { "rating_id": 2, "rating_role_description": "Basic adaptation leadership; inconsistent in driving innovation; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects adaptation frameworks; drives organizational innovation." },
+        { "rating_id": 4, "rating_role_description": "Creates innovation frameworks; improves organizational progress; mentors adaptation leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops progress strategies; drives organizational excellence; leads innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E23",
+      "category_id": "C6",
+      "expectation_value": "Contribute to community and culture",
+      "role_id": "R4",
+      "description": "Architects cultural frameworks; drives organizational community.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor cultural leadership; doesn't drive community; disrupts team engagement." },
+        { "rating_id": 2, "rating_role_description": "Basic cultural leadership; inconsistent in driving community; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects cultural frameworks; drives organizational community." },
+        { "rating_id": 4, "rating_role_description": "Creates community frameworks; improves organizational engagement; mentors cultural leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops engagement strategies; drives organizational excellence; leads community innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E24",
+      "category_id": "C7",
+      "expectation_value": "Understand user needs and empathy",
+      "role_id": "R4",
+      "description": "Architects user frameworks; drives organizational empathy.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor user leadership; doesn't drive empathy; disrupts team focus." },
+        { "rating_id": 2, "rating_role_description": "Basic user leadership; inconsistent in driving empathy; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects user frameworks; drives organizational empathy." },
+        { "rating_id": 4, "rating_role_description": "Creates empathy frameworks; improves organizational focus; mentors user leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops focus strategies; drives organizational excellence; leads empathy innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E25",
+      "category_id": "C7",
+      "expectation_value": "Incorporate feedback from users",
+      "role_id": "R4",
+      "description": "Architects feedback frameworks; drives organizational improvement.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor feedback leadership; doesn't drive improvement; disrupts team enhancement." },
+        { "rating_id": 2, "rating_role_description": "Basic feedback leadership; inconsistent in driving improvement; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects feedback frameworks; drives organizational improvement." },
+        { "rating_id": 4, "rating_role_description": "Creates improvement frameworks; improves organizational enhancement; mentors feedback leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops enhancement strategies; drives organizational excellence; leads improvement innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E26",
+      "category_id": "C8",
+      "expectation_value": "Explore new ideas and approaches",
+      "role_id": "R4",
+      "description": "Architects innovation frameworks; drives organizational creativity.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor innovation leadership; doesn't drive creativity; disrupts team exploration." },
+        { "rating_id": 2, "rating_role_description": "Basic innovation leadership; inconsistent in driving creativity; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects innovation frameworks; drives organizational creativity." },
+        { "rating_id": 4, "rating_role_description": "Creates creativity frameworks; improves organizational exploration; mentors innovation leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops exploration strategies; drives organizational excellence; leads creativity innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E27",
+      "category_id": "C8",
+      "expectation_value": "Solve problems creatively",
+      "role_id": "R4",
+      "description": "Architects solution frameworks; drives organizational problem-solving.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor solution leadership; doesn't drive problem-solving; disrupts team resolution." },
+        { "rating_id": 2, "rating_role_description": "Basic solution leadership; inconsistent in driving problem-solving; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects solution frameworks; drives organizational problem-solving." },
+        { "rating_id": 4, "rating_role_description": "Creates problem-solving frameworks; improves organizational resolution; mentors solution leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops resolution strategies; drives organizational excellence; leads problem-solving innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E28",
+      "category_id": "C9",
+      "expectation_value": "Understand basic security principles",
+      "role_id": "R4",
+      "description": "Architects security frameworks; drives organizational safety.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor security leadership; doesn't drive safety; disrupts team protection." },
+        { "rating_id": 2, "rating_role_description": "Basic security leadership; inconsistent in driving safety; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects security frameworks; drives organizational safety." },
+        { "rating_id": 4, "rating_role_description": "Creates safety frameworks; improves organizational protection; mentors security leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops protection strategies; drives organizational excellence; leads safety innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E29",
+      "category_id": "C9",
+      "expectation_value": "Follow organizational compliance",
+      "role_id": "R4",
+      "description": "Architects compliance frameworks; drives organizational adherence.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor compliance leadership; doesn't drive adherence; disrupts team policy." },
+        { "rating_id": 2, "rating_role_description": "Basic compliance leadership; inconsistent in driving adherence; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects compliance frameworks; drives organizational adherence." },
+        { "rating_id": 4, "rating_role_description": "Creates adherence frameworks; improves organizational policy; mentors compliance leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops policy strategies; drives organizational excellence; leads adherence innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E30",
+      "category_id": "C10",
+      "expectation_value": "Respond to change positively",
+      "role_id": "R4",
+      "description": "Architects change frameworks; drives organizational adaptation.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor change leadership; doesn't drive adaptation; disrupts team flexibility." },
+        { "rating_id": 2, "rating_role_description": "Basic change leadership; inconsistent in driving adaptation; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects change frameworks; drives organizational adaptation." },
+        { "rating_id": 4, "rating_role_description": "Creates adaptation frameworks; improves organizational flexibility; mentors change leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops flexibility strategies; drives organizational excellence; leads adaptation innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E31",
+      "category_id": "C11",
+      "expectation_value": "Act ethically and honestly",
+      "role_id": "R4",
+      "description": "Architects ethical frameworks; drives organizational integrity.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor ethical leadership; doesn't drive integrity; disrupts team trust." },
+        { "rating_id": 2, "rating_role_description": "Basic ethical leadership; inconsistent in driving integrity; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects ethical frameworks; drives organizational integrity." },
+        { "rating_id": 4, "rating_role_description": "Creates integrity frameworks; improves organizational trust; mentors ethical leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops trust strategies; drives organizational excellence; leads integrity innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E32",
+      "category_id": "C12",
+      "expectation_value": "Take responsibility for outcomes",
+      "role_id": "R4",
+      "description": "Architects responsibility frameworks; drives organizational accountability.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor responsibility leadership; doesn't drive accountability; disrupts team ownership." },
+        { "rating_id": 2, "rating_role_description": "Basic responsibility leadership; inconsistent in driving accountability; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects responsibility frameworks; drives organizational accountability." },
+        { "rating_id": 4, "rating_role_description": "Creates accountability frameworks; improves organizational ownership; mentors responsibility leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops ownership strategies; drives organizational excellence; leads accountability innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E33",
+      "category_id": "C13",
+      "expectation_value": "Develop others' skills",
+      "role_id": "R4",
+      "description": "Architects development frameworks; drives organizational growth.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor development leadership; doesn't drive growth; disrupts team advancement." },
+        { "rating_id": 2, "rating_role_description": "Basic development leadership; inconsistent in driving growth; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects development frameworks; drives organizational growth." },
+        { "rating_id": 4, "rating_role_description": "Creates growth frameworks; improves organizational advancement; mentors development leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops advancement strategies; drives organizational excellence; leads growth innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E34",
+      "category_id": "C14",
+      "expectation_value": "Promote inclusivity and equity",
+      "role_id": "R4",
+      "description": "Architects inclusion frameworks; drives organizational diversity.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor inclusion leadership; doesn't drive diversity; disrupts team equity." },
+        { "rating_id": 2, "rating_role_description": "Basic inclusion leadership; inconsistent in driving diversity; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects inclusion frameworks; drives organizational diversity." },
+        { "rating_id": 4, "rating_role_description": "Creates diversity frameworks; improves organizational equity; mentors inclusion leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops equity strategies; drives organizational excellence; leads diversity innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E35",
+      "category_id": "C15",
+      "expectation_value": "Work effectively in distributed teams",
+      "role_id": "R4",
+      "description": "Architects collaboration frameworks; drives organizational connectivity.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor collaboration leadership; doesn't drive connectivity; disrupts team unity." },
+        { "rating_id": 2, "rating_role_description": "Basic collaboration leadership; inconsistent in driving connectivity; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects collaboration frameworks; drives organizational connectivity." },
+        { "rating_id": 4, "rating_role_description": "Creates connectivity frameworks; improves organizational unity; mentors collaboration leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops unity strategies; drives organizational excellence; leads connectivity innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E36",
+      "category_id": "C16",
+      "expectation_value": "Seek and apply feedback",
+      "role_id": "R4",
+      "description": "Architects feedback frameworks; drives organizational improvement.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor feedback leadership; doesn't drive improvement; disrupts team enhancement." },
+        { "rating_id": 2, "rating_role_description": "Basic feedback leadership; inconsistent in driving improvement; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects feedback frameworks; drives organizational improvement." },
+        { "rating_id": 4, "rating_role_description": "Creates improvement frameworks; improves organizational enhancement; mentors feedback leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops enhancement strategies; drives organizational excellence; leads improvement innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E37",
+      "category_id": "C17",
+      "expectation_value": "Build trust and manage expectations",
+      "role_id": "R4",
+      "description": "Architects trust frameworks; drives organizational relationships.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor trust leadership; doesn't drive relationships; disrupts team confidence." },
+        { "rating_id": 2, "rating_role_description": "Basic trust leadership; inconsistent in driving relationships; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects trust frameworks; drives organizational relationships." },
+        { "rating_id": 4, "rating_role_description": "Creates relationship frameworks; improves organizational confidence; mentors trust leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops confidence strategies; drives organizational excellence; leads relationship innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E38",
+      "category_id": "C18",
+      "expectation_value": "Focus on outcomes and delivery",
+      "role_id": "R4",
+      "description": "Architects delivery frameworks; drives organizational success.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor delivery leadership; doesn't drive success; disrupts team achievement." },
+        { "rating_id": 2, "rating_role_description": "Basic delivery leadership; inconsistent in driving success; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects delivery frameworks; drives organizational success." },
+        { "rating_id": 4, "rating_role_description": "Creates success frameworks; improves organizational achievement; mentors delivery leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops achievement strategies; drives organizational excellence; leads success innovation." }
+      ]
+    },
+    {
+      "expectation_id": "E39",
+      "category_id": "C19",
+      "expectation_value": "Consider environmental and social impact",
+      "role_id": "R4",
+      "description": "Architects sustainability frameworks; drives organizational impact.",
+      "ratings_details": [
+        { "rating_id": 1, "rating_role_description": "Poor sustainability leadership; doesn't drive impact; disrupts team responsibility." },
+        { "rating_id": 2, "rating_role_description": "Basic sustainability leadership; inconsistent in driving impact; needs guidance." },
+        { "rating_id": 3, "rating_role_description": "Architects sustainability frameworks; drives organizational impact." },
+        { "rating_id": 4, "rating_role_description": "Creates impact frameworks; improves organizational responsibility; mentors sustainability leaders." },
+        { "rating_id": 5, "rating_role_description": "Develops responsibility strategies; drives organizational excellence; leads impact innovation." }
+      ]
+    }
+  ]
+} 

@@ -1,0 +1,138 @@
+{
+  "roles": [
+    {
+      "role_id": "R1",
+      "role_name": "Intern"
+    },
+    {
+      "role_id": "R2",
+      "role_name": "Junior Developer"
+    },
+    {
+      "role_id": "R3",
+      "role_name": "Mid-Level Developer"
+    },
+    {
+      "role_id": "R4",
+      "role_name": "Senior Developer"
+    },
+    {
+      "role_id": "R5",
+      "role_name": "Lead Developer / Tech Lead"
+    },
+    {
+      "role_id": "R6",
+      "role_name": "Principal Developer / Principal Engineer"
+    },
+    {
+      "role_id": "R7",
+      "role_name": "Engineering Manager / Manager"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "C1",
+      "category_name": "Technical Skills"
+    },
+    {
+      "category_id": "C2",
+      "category_name": "Collaboration"
+    },
+    {
+      "category_id": "C3",
+      "category_name": "Professionalism & Work Ethic"
+    },
+    {
+      "category_id": "C4",
+      "category_name": "Leadership"
+    },
+    {
+      "category_id": "C5",
+      "category_name": "Impact"
+    },
+    {
+      "category_id": "C6",
+      "category_name": "Growth"
+    },
+    {
+      "category_id": "C7",
+      "category_name": "Customer/User Focus"
+    },
+    {
+      "category_id": "C8",
+      "category_name": "Innovation & Creativity"
+    },
+    {
+      "category_id": "C9",
+      "category_name": "Security & Compliance"
+    },
+    {
+      "category_id": "C10",
+      "category_name": "Adaptability & Resilience"
+    },
+    {
+      "category_id": "C11",
+      "category_name": "Ethics & Integrity"
+    },
+    {
+      "category_id": "C12",
+      "category_name": "Ownership & Initiative"
+    },
+    {
+      "category_id": "C13",
+      "category_name": "Coaching & Talent Development"
+    },
+    {
+      "category_id": "C14",
+      "category_name": "Diversity, Equity & Inclusion"
+    },
+    {
+      "category_id": "C15",
+      "category_name": "Remote/Hybrid Work Effectiveness"
+    },
+    {
+      "category_id": "C16",
+      "category_name": "Continuous Improvement & Feedback"
+    },
+    {
+      "category_id": "C17",
+      "category_name": "Stakeholder Management"
+    },
+    {
+      "category_id": "C18",
+      "category_name": "Results Orientation & Delivery"
+    },
+    {
+      "category_id": "C19",
+      "category_name": "Environmental & Social Responsibility"
+    }
+  ],
+  "ratings": [
+    { "rating_id": 1, "rating_description": "Does Not Meet Expectations" },
+    { "rating_id": 2, "rating_description": "Needs Improvement" },
+    { "rating_id": 3, "rating_description": "Meets Expectations" },
+    { "rating_id": 4, "rating_description": "Exceeds Expectations" },
+    { "rating_id": 5, "rating_description": "Outstanding" }
+  ],
+  "ratingDescriptions": {
+    "1": "Needs Improvement",
+    "2": "Below Expectations",
+    "3": "Meets Expectations",
+    "4": "Exceeds Expectations",
+    "5": "Outstanding"
+  },
+  "commonCriteria": {
+    "communication": {
+      "name": "Communication Skills",
+      "description": "Ability to effectively communicate ideas, requirements, and feedback"
+    },
+    "teamwork": {
+      "name": "Teamwork",
+      "description": "Collaboration and contribution to team goals"
+    },
+    "punctuality": {
+      "name": "Punctuality",
+      "description": "Timeliness in meetings, deadlines, and commitments"
+    }
+  }
+} 
