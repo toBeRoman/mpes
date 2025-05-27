@@ -84,27 +84,19 @@
     },
     {
       "category_id": "C14",
-      "category_name": "Diversity, Equity & Inclusion"
-    },
-    {
-      "category_id": "C15",
       "category_name": "Remote/Hybrid Work Effectiveness"
     },
     {
-      "category_id": "C16",
+      "category_id": "C15",
       "category_name": "Continuous Improvement & Feedback"
     },
     {
-      "category_id": "C17",
+      "category_id": "C16",
       "category_name": "Stakeholder Management"
     },
     {
-      "category_id": "C18",
+      "category_id": "C17",
       "category_name": "Results Orientation & Delivery"
-    },
-    {
-      "category_id": "C19",
-      "category_name": "Environmental & Social Responsibility"
     }
   ],
   "ratings": [
@@ -120,19 +112,5 @@
     "3": "Meets Expectations",
     "4": "Exceeds Expectations",
     "5": "Outstanding"
-  },
-  "commonCriteria": {
-    "communication": {
-      "name": "Communication Skills",
-      "description": "Ability to effectively communicate ideas, requirements, and feedback"
-    },
-    "teamwork": {
-      "name": "Teamwork",
-      "description": "Collaboration and contribution to team goals"
-    },
-    "punctuality": {
-      "name": "Punctuality",
-      "description": "Timeliness in meetings, deadlines, and commitments"
-    }
   }
 } 

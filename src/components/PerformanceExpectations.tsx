@@ -42,9 +42,21 @@ const PerformanceExpectations: React.FC = () => {
   const handleDownloadPDF = () => {
     const doc = new jsPDF({ orientation: 'landscape', unit: 'pt', format: 'a3' });
     const pageWidth = doc.internal.pageSize.getWidth();
-    const tableWidth = pageWidth - 80; // 40pt margin on each side
-    const firstColWidth = tableWidth * 0.5;
-    const otherColWidth = (tableWidth * 0.5) / Object.keys(roleData).length;
+    const pageHeight = doc.internal.pageSize.getHeight();
+    const margin = 40;
+    const tableWidth = pageWidth - (margin * 2);
+    const firstColWidth = tableWidth * 0.3;
+    const otherColWidth = (tableWidth * 0.7) / Object.keys(roleData).length;
+
+    // Add title
+    doc.setFontSize(24);
+    doc.setTextColor(44, 62, 80); // Dark blue color
+    doc.text('Performance Expectations by Role', pageWidth / 2, margin, { align: 'center' });
+
+    // Add subtitle with date
+    doc.setFontSize(12);
+    doc.setTextColor(108, 117, 125); // Gray color
+    doc.text(`Generated on ${new Date().toLocaleDateString()}`, pageWidth / 2, margin + 25, { align: 'center' });
 
     // Table headers
     const head = [
@@ -54,39 +66,112 @@ const PerformanceExpectations: React.FC = () => {
       ]
     ];
 
+    // Rating colors (very pale, barely visible pastels)
+    const ratingColors: Record<number, [number, number, number]> = {
+      1: [255, 240, 240],   // Very Light Red
+      2: [255, 247, 235],   // Very Light Orange
+      3: [255, 255, 240],   // Very Light Yellow
+      4: [240, 255, 240],   // Very Light Green
+      5: [240, 248, 255]    // Very Light Blue
+    };
+
     // Table body
-    const body = allCategories.map(categoryId => {
-      const categoryExpectations = Object.entries(roleData).map(([role, data]) => {
-        const expectation = data.expectations.find(exp => exp.category_id === categoryId);
-        if (!expectation) return 'Not Applicable';
-        // Combine description and ratings
-        const ratings = expectation.ratings_details.map(
-          r => `${r.rating_id}: ${r.rating_role_description}`
-        ).join('\n');
-        return `${expectation.description}\n${ratings}`;
-      });
-      // Category name in first column
-      const categoryName = roleData['Intern'].expectations.find(exp => exp.category_id === categoryId)?.expectation_value;
-      return [
-        categoryName || 'N/A',
-        ...categoryExpectations
+    const body: any[] = [];
+    allCategories.forEach(categoryId => {
+      // First row: category name and descriptions for each role
+      const descRow = [
+        roleData['Intern'].expectations.find(exp => exp.category_id === categoryId)?.expectation_value || 'N/A',
+        ...Object.entries(roleData).map(([role, data]) => {
+          const expectation = data.expectations.find(exp => exp.category_id === categoryId);
+          return expectation ? expectation.description : 'Not Applicable';
+        })
       ];
+      body.push(descRow);
+
+      // Next 5 rows: ratings 1-5 for each role, color-coded
+      for (let ratingNum = 1; ratingNum <= 5; ratingNum++) {
+        const ratingRow = [
+          ratingNum === 1 ? 'Ratings:' : '', // Only show label on first rating row
+          ...Object.entries(roleData).map(([role, data]) => {
+            const expectation = data.expectations.find(exp => exp.category_id === categoryId);
+            if (!expectation) return '';
+            const rating = expectation.ratings_details.find(r => r.rating_id === ratingNum);
+            return rating ? `[${rating.rating_id}] ${rating.rating_role_description}` : '';
+          })
+        ];
+        body.push(ratingRow);
+      }
     });
+
+    // For color backgrounds, store which rows are rating rows and their rating number
+    const ratingRowInfo: { rowIdx: number; ratingNum: number }[] = [];
+    let rowIdx = 0;
+    allCategories.forEach(() => {
+      rowIdx++; // skip desc row
+      for (let ratingNum = 1; ratingNum <= 5; ratingNum++) {
+        ratingRowInfo.push({ rowIdx, ratingNum });
+        rowIdx++;
+      }
+    });
+
+    let currentPage = 1;
+    const addPageNumber = () => {
+      doc.setFontSize(10);
+      doc.setTextColor(108, 117, 125);
+      doc.text(`Page ${currentPage}`, pageWidth - margin, pageHeight - margin);
+      currentPage++;
+    };
 
     (doc as any).autoTable({
       head,
       body,
-      startY: 60,
-      styles: { fontSize: 12, cellPadding: 6, cellWidth: 'wrap' },
-      headStyles: { fillColor: [41, 128, 185], fontSize: 14 },
+      startY: margin + 50,
+      styles: { 
+        fontSize: 10,
+        cellPadding: 8,
+        lineColor: [200, 200, 200],
+        lineWidth: 0.5,
+        font: 'helvetica',
+        overflow: 'linebreak',
+        cellWidth: 'wrap',
+        minCellHeight: 20
+      },
+      headStyles: { 
+        fillColor: [41, 128, 185],
+        fontSize: 12,
+        fontStyle: 'bold',
+        textColor: [255, 255, 255],
+        halign: 'center'
+      },
       columnStyles: {
-        0: { cellWidth: firstColWidth },
+        0: { 
+          cellWidth: firstColWidth,
+          fontStyle: 'bold',
+          fillColor: [248, 249, 250]
+        },
         1: { cellWidth: otherColWidth },
         2: { cellWidth: otherColWidth },
         3: { cellWidth: otherColWidth },
-        4: { cellWidth: otherColWidth },
+        4: { cellWidth: otherColWidth }
       },
-      tableWidth: tableWidth
+      tableWidth: tableWidth,
+      margin: { left: margin, right: margin },
+      didDrawPage: addPageNumber,
+      alternateRowStyles: {
+        fillColor: [255, 255, 255]
+      },
+      theme: 'grid',
+      willDrawCell: function(data: any) {
+        // Color only rating rows (not description rows)
+        const info = ratingRowInfo.find(r => r.rowIdx === data.row.index);
+        if (info && data.column.index > 0) {
+          const color = ratingColors[info.ratingNum];
+          if (color) {
+            doc.setFillColor(color[0], color[1], color[2]); // full opacity
+            doc.rect(data.cell.x, data.cell.y, data.cell.width, data.cell.height, 'F');
+          }
+        }
+      }
     });
 
     doc.save('Performance_Expectations.pdf');

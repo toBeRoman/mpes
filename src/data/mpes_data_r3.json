@@ -450,52 +450,10 @@
     },
     {
       "expectation_id": "E33",
-      "category_id": "C13",
-      "expectation_value": "Develop others' skills",
-      "role_id": "R3",
-      "description": "Creates development frameworks; mentors team members.",
-      "ratings_details": [
-        { "rating_id": 1, "rating_role_description": "Rarely helps others; doesn't share knowledge; disrupts team growth." },
-        { "rating_id": 2, "rating_role_description": "Basic peer support; inconsistent mentoring; needs guidance." },
-        { "rating_id": 3, "rating_role_description": "Creates development frameworks; mentors team members." },
-        { "rating_id": 4, "rating_role_description": "Develops mentoring frameworks; improves team growth; mentors others." },
-        { "rating_id": 5, "rating_role_description": "Creates development strategies; drives team excellence; leads mentoring." }
-      ]
-    },
-    {
-      "expectation_id": "E34",
-      "category_id": "C14",
-      "expectation_value": "Promote inclusivity and equity",
-      "role_id": "R3",
-      "description": "Champions inclusivity; drives team diversity.",
-      "ratings_details": [
-        { "rating_id": 1, "rating_role_description": "Shows bias; doesn't help others; disrupts team inclusion." },
-        { "rating_id": 2, "rating_role_description": "Basic inclusivity; inconsistent in helping others; needs guidance." },
-        { "rating_id": 3, "rating_role_description": "Champions inclusivity; drives team diversity." },
-        { "rating_id": 4, "rating_role_description": "Creates inclusion frameworks; improves team diversity; mentors others." },
-        { "rating_id": 5, "rating_role_description": "Develops inclusion strategies; drives team equity; leads diversity." }
-      ]
-    },
-    {
-      "expectation_id": "E35",
       "category_id": "C15",
-      "expectation_value": "Work effectively in distributed teams",
-      "role_id": "R3",
-      "description": "Drives remote collaboration; mentors others in distributed work.",
-      "ratings_details": [
-        { "rating_id": 1, "rating_role_description": "Poor remote work; doesn't help others; disrupts team collaboration." },
-        { "rating_id": 2, "rating_role_description": "Basic remote work; inconsistent in helping others; needs guidance." },
-        { "rating_id": 3, "rating_role_description": "Drives remote collaboration; mentors others in distributed work." },
-        { "rating_id": 4, "rating_role_description": "Creates collaboration frameworks; improves team remote work; mentors others." },
-        { "rating_id": 5, "rating_role_description": "Develops remote strategies; drives team collaboration; leads excellence." }
-      ]
-    },
-    {
-      "expectation_id": "E36",
-      "category_id": "C16",
       "expectation_value": "Seek and apply feedback",
       "role_id": "R3",
-      "description": "Drives feedback culture; mentors others in improvement.",
+      "description": "Seeks and applies feedback regularly.",
       "ratings_details": [
         { "rating_id": 1, "rating_role_description": "Resists feedback; doesn't help others; disrupts team improvement." },
         { "rating_id": 2, "rating_role_description": "Accepts feedback; inconsistent in helping others; needs guidance." },
@@ -505,11 +463,11 @@
       ]
     },
     {
-      "expectation_id": "E37",
-      "category_id": "C17",
+      "expectation_id": "E34",
+      "category_id": "C16",
       "expectation_value": "Build trust and manage expectations",
       "role_id": "R3",
-      "description": "Builds team trust; drives expectation management.",
+      "description": "Observes stakeholder interactions.",
       "ratings_details": [
         { "rating_id": 1, "rating_role_description": "Breaks trust; doesn't help others; disrupts team relationships." },
         { "rating_id": 2, "rating_role_description": "Basic trust building; inconsistent in helping others; needs guidance." },
@@ -519,31 +477,17 @@
       ]
     },
     {
-      "expectation_id": "E38",
-      "category_id": "C18",
+      "expectation_id": "E35",
+      "category_id": "C17",
       "expectation_value": "Focus on outcomes and delivery",
       "role_id": "R3",
-      "description": "Drives team delivery; mentors others in outcome focus.",
+      "description": "Completes tasks as assigned; meets deadlines.",
       "ratings_details": [
         { "rating_id": 1, "rating_role_description": "Poor delivery; doesn't help others; disrupts team outcomes." },
         { "rating_id": 2, "rating_role_description": "Basic delivery; inconsistent in helping others; needs guidance." },
         { "rating_id": 3, "rating_role_description": "Drives team delivery; mentors others in outcome focus." },
         { "rating_id": 4, "rating_role_description": "Creates delivery frameworks; improves team outcomes; mentors others." },
         { "rating_id": 5, "rating_role_description": "Develops delivery strategies; drives team success; leads excellence." }
-      ]
-    },
-    {
-      "expectation_id": "E39",
-      "category_id": "C19",
-      "expectation_value": "Consider environmental and social impact",
-      "role_id": "R3",
-      "description": "Champions sustainability; drives team environmental awareness.",
-      "ratings_details": [
-        { "rating_id": 1, "rating_role_description": "Shows no interest; doesn't help others; disrupts team impact." },
-        { "rating_id": 2, "rating_role_description": "Basic awareness; inconsistent in helping others; needs guidance." },
-        { "rating_id": 3, "rating_role_description": "Champions sustainability; drives team environmental awareness." },
-        { "rating_id": 4, "rating_role_description": "Creates sustainability frameworks; improves team impact; mentors others." },
-        { "rating_id": 5, "rating_role_description": "Develops sustainability strategies; drives team impact; leads excellence." }
       ]
     }
   ]
